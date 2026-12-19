@@ -20,7 +20,7 @@
     "@astrojs/react": "^3.6.2",
     "@tutorialkit/astro": "1.1.0",
     "@tutorialkit/theme": "1.1.0",
-    "@tutorialkit/types": "1.1.0",
+    "@tutorialkit/types": "1.6.0",
     "@types/node": "^20.16.12",
     "@types/react": "^18.3.11",
     "astro": "^4.16.6",
