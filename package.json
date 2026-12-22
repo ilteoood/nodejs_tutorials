@@ -3,6 +3,9 @@
   "version": "0.0.1",
   "type": "module",
   "private": true,
+  "engines": {
+    "node": ">=26"
+  },
   "scripts": {
     "astro": "astro",
     "build": "astro check && astro build",
@@ -11,20 +14,20 @@
     "start": "astro dev"
   },
   "dependencies": {
-    "@tutorialkit/react": "1.1.0",
+    "@tutorialkit/react": "1.6.0",
     "react": "^18.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^18.3.1"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@astrojs/react": "^3.6.2",
-    "@tutorialkit/astro": "1.1.0",
-    "@tutorialkit/theme": "1.1.0",
+    "@tutorialkit/astro": "1.6.0",
+    "@tutorialkit/theme": "1.6.0",
     "@tutorialkit/types": "1.6.0",
     "@types/node": "^20.16.12",
     "@types/react": "^18.3.11",
-    "astro": "^7.5.2",
+    "astro": "^4.16.19",
     "prettier-plugin-astro": "^0.14.1",
-    "typescript": "^7.0.2"
+    "typescript": "^6.0.3"
   }
 }
