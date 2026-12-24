@@ -24,7 +24,7 @@
     "@tutorialkit/astro": "1.6.0",
     "@tutorialkit/theme": "1.6.0",
     "@tutorialkit/types": "1.6.0",
-    "@types/node": "^20.16.12",
+    "@types/node": "^26.6.12",
     "@types/react": "^18.3.11",
     "astro": "^4.16.19",
     "prettier-plugin-astro": "^0.14.1",
